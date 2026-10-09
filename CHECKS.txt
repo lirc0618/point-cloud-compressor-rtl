@@ -1,0 +1,2 @@
+Command: iverilog -g2012 -t null -s occ_perf_top -c files.f
+Exit code: 0
